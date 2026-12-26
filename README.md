@@ -1,4 +1,4 @@
-# Auspify Full Stack Internship - Task 1: Personal Portfolio Website
+# Personal Portfolio Website
 
 ## 📌 Project Overview
 A responsive personal portfolio website developed to showcase developer projects, technical certifications, competitive coding achievements, and contact details.
